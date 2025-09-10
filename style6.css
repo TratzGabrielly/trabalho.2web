@@ -1,0 +1,155 @@
+header {
+    background: linear-gradient(to right, #005c7e, #022c44);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+header input {
+    width: 80%;
+}
+
+
+header a {
+    text-decoration: none;
+    color: white;
+}
+
+body {
+    margin: 0;
+    background-color: beige;
+    font-family: "Dosis", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+
+.search-section {
+    text-align: center;
+    padding: 15px 15px;
+    background: linear-gradient(to right, #005c7e, #022c44);
+    color: white;
+}
+
+.search-section h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.search-box button {
+    background: #000000;
+    border: none;
+    padding: 15px 25px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.search-box input{
+    width: 100%;
+}
+
+.search-box button:hover {
+    background: #000000;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    max-width: 700px;
+    margin: auto;
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+nav {
+    background: linear-gradient(to right, #005c7e, #022c44);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    
+
+}
+
+nav a {
+    padding: 0 5%;
+    text-decoration: none;
+    color: white;
+
+}
+
+nav a:hover {
+
+    text-decoration: white;
+}
+.search-box {
+    background: #fff;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 8px;
+}
+
+.search-box input, .search-box select, .search-box button {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.search-box button {
+    background: #000000;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: #000000;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    margin: 40px 0;
+}
+
+.feature {
+    width: 25%;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.feature h3 {
+    color: #000000;
+}
+.hotels {
+    width: 80%;
+    margin: auto;
+}
+
+.hotel {
+    display: flex;
+    background: white;
+    margin: 15px 0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.hotel img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.hotel-info {
+    padding: 15px;
+}
